@@ -1,0 +1,35 @@
+model,candidate,cv_macro_f1_mean,cv_macro_f1_std,cv_accuracy_mean,cv_accuracy_std,rank_by_macro_f1
+kNN,"{""classifier__n_neighbors"": 3, ""classifier__weights"": ""uniform""}",0.41697682227945165,0.006756639130154385,0.4192380579200064,0.005982159967189017,10
+kNN,"{""classifier__n_neighbors"": 3, ""classifier__weights"": ""distance""}",0.438566498907113,0.008443137394174079,0.4401336415185508,0.008186355022544316,9
+kNN,"{""classifier__n_neighbors"": 5, ""classifier__weights"": ""uniform""}",0.4429619362646668,0.006654587805579961,0.44414546241193803,0.005545018937887392,8
+kNN,"{""classifier__n_neighbors"": 5, ""classifier__weights"": ""distance""}",0.461736379742588,0.007930947564817208,0.4639389573248217,0.007543514880702003,7
+kNN,"{""classifier__n_neighbors"": 11, ""classifier__weights"": ""uniform""}",0.47175142098314266,0.006395688490828324,0.47381369293976744,0.006383646475629835,6
+kNN,"{""classifier__n_neighbors"": 11, ""classifier__weights"": ""distance""}",0.4883694908057083,0.007896323145622287,0.49131503114311137,0.007746933371793431,5
+kNN,"{""classifier__n_neighbors"": 25, ""classifier__weights"": ""uniform""}",0.49227472031350317,0.002552903090954064,0.4952388629800282,0.0025078250060171655,4
+kNN,"{""classifier__n_neighbors"": 25, ""classifier__weights"": ""distance""}",0.5069534547113864,0.0028914181861968047,0.5102713277737155,0.003520990603650178,2
+kNN,"{""classifier__n_neighbors"": 41, ""classifier__weights"": ""uniform""}",0.5004710839541839,0.008092937887935572,0.5037909541729981,0.0075107229053693715,3
+kNN,"{""classifier__n_neighbors"": 41, ""classifier__weights"": ""distance""}",0.5126936862457713,0.00821786949508218,0.5162225133810616,0.007626697087656105,1
+Random Forest,"{""classifier__max_depth"": 10, ""classifier__min_samples_leaf"": 1, ""classifier__n_estimators"": 200}",0.532253980381787,0.006751239263453127,0.5439077442420327,0.006358510932429542,15
+Random Forest,"{""classifier__max_depth"": 10, ""classifier__min_samples_leaf"": 1, ""classifier__n_estimators"": 400}",0.5334631924628506,0.006882387123941607,0.5450978414206686,0.006332305737784783,13
+Random Forest,"{""classifier__max_depth"": 10, ""classifier__min_samples_leaf"": 3, ""classifier__n_estimators"": 200}",0.5310257501998871,0.005941446721013279,0.5428936446128423,0.005216765623699247,18
+Random Forest,"{""classifier__max_depth"": 10, ""classifier__min_samples_leaf"": 3, ""classifier__n_estimators"": 400}",0.5320608013434508,0.006768644383190901,0.5438635650670035,0.006052612765915962,16
+Random Forest,"{""classifier__max_depth"": 10, ""classifier__min_samples_leaf"": 5, ""classifier__n_estimators"": 200}",0.5311442269414288,0.006693503577565874,0.5432464463266755,0.006054487458736402,17
+Random Forest,"{""classifier__max_depth"": 10, ""classifier__min_samples_leaf"": 5, ""classifier__n_estimators"": 400}",0.5326788414774958,0.006606521739747371,0.5445689255383621,0.005983169068767643,14
+Random Forest,"{""classifier__max_depth"": 20, ""classifier__min_samples_leaf"": 1, ""classifier__n_estimators"": 200}",0.5577947146169782,0.0049790033104098455,0.5667429355108439,0.004770156242286334,2
+Random Forest,"{""classifier__max_depth"": 20, ""classifier__min_samples_leaf"": 1, ""classifier__n_estimators"": 400}",0.5589747900981648,0.005094738588902402,0.567844975605243,0.005082991225225795,1
+Random Forest,"{""classifier__max_depth"": 20, ""classifier__min_samples_leaf"": 3, ""classifier__n_estimators"": 200}",0.5552289598449025,0.006874606232475625,0.565068111343183,0.006649663556007254,6
+Random Forest,"{""classifier__max_depth"": 20, ""classifier__min_samples_leaf"": 3, ""classifier__n_estimators"": 400}",0.5560238153460396,0.006230619496021581,0.5657293023577648,0.005709419032942347,5
+Random Forest,"{""classifier__max_depth"": 20, ""classifier__min_samples_leaf"": 5, ""classifier__n_estimators"": 200}",0.5495847363086833,0.0067028653169324,0.5602627562751727,0.006038104227219624,10
+Random Forest,"{""classifier__max_depth"": 20, ""classifier__min_samples_leaf"": 5, ""classifier__n_estimators"": 400}",0.5497461479844212,0.008533999265449592,0.5607036636645042,0.007964263240741714,9
+Random Forest,"{""classifier__max_depth"": null, ""classifier__min_samples_leaf"": 1, ""classifier__n_estimators"": 200}",0.5572133523578081,0.006141753151284007,0.5658172719777304,0.00592620628980204,3
+Random Forest,"{""classifier__max_depth"": null, ""classifier__min_samples_leaf"": 1, ""classifier__n_estimators"": 400}",0.5568549139345526,0.0058390414094029045,0.5659494596457346,0.005352270086427426,4
+Random Forest,"{""classifier__max_depth"": null, ""classifier__min_samples_leaf"": 3, ""classifier__n_estimators"": 200}",0.5532743967664283,0.002589283929452391,0.5631282315618514,0.002471470163115454,7
+Random Forest,"{""classifier__max_depth"": null, ""classifier__min_samples_leaf"": 3, ""classifier__n_estimators"": 400}",0.5524707409128234,0.006902523647328215,0.5627315227840538,0.0063448127130680595,8
+Random Forest,"{""classifier__max_depth"": null, ""classifier__min_samples_leaf"": 5, ""classifier__n_estimators"": 200}",0.5485606450248011,0.00664958833338615,0.5592489093205426,0.006071530615931054,11
+Random Forest,"{""classifier__max_depth"": null, ""classifier__min_samples_leaf"": 5, ""classifier__n_estimators"": 400}",0.5483734754510053,0.006441120752426697,0.559249016221318,0.006218931854877015,12
+RBF SVM,"{""classifier__C"": 0.1, ""classifier__gamma"": ""scale""}",0.5059662724643479,0.00393307835645483,0.5151649440092612,0.003070021200480736,6
+RBF SVM,"{""classifier__C"": 0.1, ""classifier__gamma"": 0.1}",0.5073930837428055,0.0039441093341989605,0.5168842291812684,0.0032281070283199987,5
+RBF SVM,"{""classifier__C"": 1, ""classifier__gamma"": ""scale""}",0.5290516528401206,0.005085128983873203,0.5375595583093196,0.005420074252051819,2
+RBF SVM,"{""classifier__C"": 1, ""classifier__gamma"": 0.1}",0.5319776085314979,0.00619560136176973,0.5401604055854295,0.006747799851324022,1
+RBF SVM,"{""classifier__C"": 10, ""classifier__gamma"": ""scale""}",0.5234603768619686,0.005077878862414157,0.5277727145683211,0.005875638033666845,3
+RBF SVM,"{""classifier__C"": 10, ""classifier__gamma"": 0.1}",0.5172838608998783,0.004542098604050977,0.5211600366805715,0.005353918799955663,4

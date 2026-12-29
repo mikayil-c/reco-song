@@ -1,0 +1,13 @@
+# Python generated files and local environment
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+/tmp/
+
+# Never publish the local dataset or its contents
+/data/
+
+# Existing local planning and course handout files
+/AGENTS.md
+/PLAN.md

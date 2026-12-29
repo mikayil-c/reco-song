@@ -1,0 +1,12 @@
+feature,valid_rule,invalid_count
+danceability,0 <= value <= 1,0
+energy,0 <= value <= 1,0
+speechiness,0 <= value <= 1,0
+acousticness,0 <= value <= 1,0
+instrumentalness,0 <= value <= 1,0
+liveness,0 <= value <= 1,0
+valence,0 <= value <= 1,0
+key,integer from 0 through 11,0
+mode,0 or 1,0
+tempo,greater than 0,1
+duration_ms,greater than 0,0

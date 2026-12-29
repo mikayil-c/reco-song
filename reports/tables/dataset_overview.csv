@@ -1,0 +1,9 @@
+measure,value
+rows,32833
+columns,23
+audio_features_expected_by_plan,12
+missing_cells,0
+track_ids_repeated,3166
+rows_with_repeated_track_id,7643
+track_ids_with_conflicting_genre,1687
+exact_duplicate_rows,0
